@@ -1,0 +1,25 @@
+cluster,country_tokens,count
+0,United States,277
+0,India,98
+0,United Kingdom,47
+0,Hong Kong,35
+0,Egypt,16
+0,France,16
+0,Canada,11
+0,Germany,10
+1,United States,2111
+1,India,816
+1,United Kingdom,420
+1,Canada,264
+1,France,248
+1,Spain,156
+1,Germany,145
+1,China,99
+2,United States,909
+2,United Kingdom,256
+2,Japan,184
+2,South Korea,158
+2,Canada,137
+2,France,85
+2,India,76
+2,Taiwan,70

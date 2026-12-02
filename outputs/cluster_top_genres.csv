@@ -1,0 +1,25 @@
+cluster,genre_tokens,count
+0,Dramas,216
+0,International Movies,172
+0,Comedies,158
+0,Action & Adventure,133
+0,Classic Movies,102
+0,Cult Movies,41
+0,Romantic Movies,41
+0,Children & Family Movies,37
+1,International Movies,2248
+1,Dramas,1878
+1,Comedies,1301
+1,Documentaries,725
+1,Independent Movies,639
+1,Action & Adventure,587
+1,Romantic Movies,490
+1,Thrillers,468
+2,International TV Shows,1196
+2,TV Dramas,700
+2,TV Comedies,519
+2,Crime TV Shows,426
+2,Kids' TV,407
+2,Docuseries,350
+2,Romantic TV Shows,333
+2,British TV Shows,229
